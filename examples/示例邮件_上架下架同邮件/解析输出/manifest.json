@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-08-11T10:32:29+08:00",
+  "mail_dir": "/Users/yancyyan/email-parse-skill/examples/示例邮件_上架下架同邮件",
+  "skill_root": "/Users/yancyyan/email-parse-skill/mail-parse",
+  "skill": [
+    {
+      "file": "SKILL.md",
+      "size": 10197,
+      "sha256": "6c0d551e52c5d7267b67746a33bc1053b43373acead2181eb5836bd52fe3a5ea"
+    },
+    {
+      "file": "references/上架拆解.md",
+      "size": 3519,
+      "sha256": "9eb444cef676b996aeb1384cc312f929508003120663dc26fed880e75a08a037"
+    },
+    {
+      "file": "references/下架拆解.md",
+      "size": 2990,
+      "sha256": "ca0166e025fbd0828cea46415b09552be1979f58a4a3b79593bb01552af601ba"
+    },
+    {
+      "file": "scripts/build_manifest.py",
+      "size": 2408,
+      "sha256": "1264fc4b8608a0b6779ac968018041b2d3dddf4556ce99e5cabc1b4e53757a88"
+    },
+    {
+      "file": "scripts/build_param_xlsx.py",
+      "size": 4656,
+      "sha256": "e7f649061de4941f4e2b027cc286bfdbf5efbf1acad6b101f0b655fe23f47cf8"
+    },
+    {
+      "file": "scripts/extract_body.py",
+      "size": 4013,
+      "sha256": "4ec4893a426187e8f635c756f2761431f23312ec7f055f47eb2903222ecb78cb"
+    },
+    {
+      "file": "scripts/inspect_xlsx.py",
+      "size": 1642,
+      "sha256": "82f7f3a42f252050d37400af16a19c974c6ea5a11b5cd904019f7dc995809cba"
+    },
+    {
+      "file": "scripts/unpack_eml.py",
+      "size": 3081,
+      "sha256": "ed98f091caca26e6efae1c7e4aa6d99e649d725e8baa61d1c5f15a0838784285"
+    }
+  ],
+  "input": [
+    {
+      "file": "邮件内容.html",
+      "size": 1533,
+      "sha256": "a9e1600776966588737aab63df7320905678e626f8ad4faf58239c70aff8fdc5"
+    },
+    {
+      "file": "附件/示例省联通产品规则表.xlsx",
+      "size": 6261,
+      "sha256": "403b121f80d05983676fca52d21ac3352e77d55eb4fad411c92192e6a3b03290"
+    }
+  ],
+  "output": [
+    {
+      "file": "spec.json",
+      "size": 7591,
+      "sha256": "3359d5d40234431c4323b1767c36f9102e83b3e238b1285c2a06760fb0d7b1cd"
+    },
+    {
+      "file": "上架入参_示例3元2GB4小时包.xlsx",
+      "size": 5784,
+      "sha256": "22b8911ebe32df6cb78abeef0922e9e68898c5787fafc4ae3f0404cdddce74d5"
+    },
+    {
+      "file": "上架入参_示例8元6GB日包.xlsx",
+      "size": 5784,
+      "sha256": "9cacadd95928d6fea1c2ba8442e8902802aaf68b410667e6c05ee365ab46f976"
+    },
+    {
+      "file": "下架入参_示例12元8GB日包.xlsx",
+      "size": 7014,
+      "sha256": "c8d1512b5e1d412adaf7c321f5339540318e8e474f6c3800c94b8c585910bc8d"
+    },
+    {
+      "file": "下架入参_示例5元3GB2小时包.xlsx",
+      "size": 7015,
+      "sha256": "b1fc18f7062153bf6ec2026979f7816d36979a812f4cc807b45b03262d5181a3"
+    },
+    {
+      "file": "正文.txt",
+      "size": 1128,
+      "sha256": "14c79ece720005e886a4be6cbed02b09c561393dfa36d2274e8e76a5776df1a0"
+    },
+    {
+      "file": "解析报告.md",
+      "size": 3322,
+      "sha256": "7d586d420f600b67f9c91eb8f9af83b0d40daa4f0fa0a2d912db9e5839ea61e5"
+    }
+  ]
+}
